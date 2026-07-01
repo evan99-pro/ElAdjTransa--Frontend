@@ -1,0 +1,67 @@
+.search-item {
+  display: flex;
+  gap: 15px;
+
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+
+  align-items: center;
+}
+
+.search-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+
+  border-radius: 8px;
+}
+
+.search-info {
+  flex: 1;
+}
+
+.search-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.search-desc {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.search-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-price {
+  font-size: 16px;
+  font-weight: bold;
+  color: green;
+}
+
+.search-btn {
+  padding: 6px 12px;
+  background: #ff6b00;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.wid{
+  width: 45%;
+}
+
+.specialbouton{
+  background-color: rgb(247, 123, 8);
+  opacity: 0.9;
+  color: white;
+  border-radius : 10px;
+  width: 40px;
+  height: 30px;
+  font-weight: bold;
+}

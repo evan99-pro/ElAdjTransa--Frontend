@@ -1,0 +1,52 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  
+}
+
+/*CartPage css*/
+.cart-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.cart-row img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.cart-row .info {
+  flex: 1;
+}
+
+.cart-row .qty {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cart-row .subtotal {
+  font-weight: bold;
+}
+
+.summary {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: orange;
+  border: none;
+  padding: 12px;
+  color: white;
+  font-weight: bold;
+  margin-top: 10px;
+}

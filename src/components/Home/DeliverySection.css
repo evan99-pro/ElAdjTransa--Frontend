@@ -1,0 +1,63 @@
+.delivery-section {
+  background: /*linear-gradient(135deg, #0f5132, #198754);*/ rgba(14, 61, 49, 0.74);
+  color: white;
+}
+
+.delivery-bg {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,255,255,0.1), transparent);
+  top: -100px;
+  left: -100px;
+}
+
+.delivery-animation {
+  max-width: 400px;
+  margin: auto;
+}
+
+
+.feature-card {
+  background: rgba(255,255,255,0.1);
+  padding: 12px 15px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.feature-card:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateY(-3px);
+}
+
+
+.btn-warning {
+  background-color: #ff6b00;
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: #e65c00;
+}
+
+
+.lottie-box {
+  max-width: 250px;
+  margin: auto;
+}
+
+@media (min-width: 768px) {
+  .lottie-box {
+    max-width: 450px;
+  }
+}
+
+
+@media (min-width: 1200px) {
+  .lottie-box {
+    max-width: 550px;
+  }
+}
+

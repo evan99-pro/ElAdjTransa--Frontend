@@ -1,0 +1,11 @@
+.products-row {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+}
+
+.search-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

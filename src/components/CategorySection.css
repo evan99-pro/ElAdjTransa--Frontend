@@ -1,0 +1,11 @@
+.category-title{
+  background-color: rgba(11, 92, 71, 0.74);
+  font-family:  'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 10px 15px;
+  border-radius: 4px;
+  
+}
