@@ -1,5 +1,4 @@
-
-
+const API_URL = import.meta.env.VITE_API_URL || 'https://eladjtransa-backend.onrender.com';
 let isRefreshing = false;
 let failedQueue = [];
 
@@ -24,7 +23,7 @@ const refreshAccessToken = async () => {
   }
 
   try {
-    const response = await fetch(`https://eladjtransa-backend.onrender.com/api/token/refresh/`, {
+    const response = await fetch(`${API_URL}/api/token/refresh/`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ refresh }),
@@ -59,7 +58,7 @@ const apiFetch = async (url, options = {}) => {
   }
 
   try {
-    let response = await fetch(`https://eladjtransa-backend.onrender.com${url}`, {
+    let response = await fetch(`${API_URL}${url}`, {
       ...options,
       headers,
     });
@@ -71,7 +70,7 @@ const apiFetch = async (url, options = {}) => {
           failedQueue.push({ resolve, reject });
         }).then(newToken => {
           headers['Authorization'] = `Bearer ${newToken}`;
-          return fetch(`https://eladjtransa-backend.onrender.com${url}`, { ...options, headers });
+          return fetch(`${API_URL}${url}`, { ...options, headers });
         });
       }
 
@@ -87,7 +86,7 @@ const apiFetch = async (url, options = {}) => {
       processQueue(null, newToken);
 
       headers['Authorization'] = `Bearer ${newToken}`;
-      response = await fetch(`https://eladjtransa-backend.onrender.com${url}`, { ...options, headers });
+      response = await fetch(`${API_URL}${url}`, { ...options, headers });
     }
 
     return response;
